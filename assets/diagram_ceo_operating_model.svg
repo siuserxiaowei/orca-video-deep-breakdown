@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920">
+<defs>
+ <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#1f365d" flood-opacity=".14"/></filter>
+ <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 12,6 0,12Z" fill="#6f87ad"/></marker>
+</defs>
+<rect width="1600" height="920" rx="36" fill="#fbfcff"/>
+<text x="70" y="78" font-family="sans-serif" font-size="42" font-weight="700" fill="#182033">从“堆 Agent”到“Bot 中层”</text>
+<text x="70" y="120" font-family="sans-serif" font-size="24" fill="#66758e">公开帖子与访谈转述里的运营模型，重点看结构，不把数字当成产品承诺</text>
+<g filter="url(#shadow)">
+ <rect x="80" y="180" width="410" height="245" rx="26" fill="#fff4e9" stroke="#f5b078" stroke-width="3"/>
+ <text x="285" y="235" text-anchor="middle" font-family="sans-serif" font-size="30" font-weight="700" fill="#a95a25">早期：400 个并发 Agent</text>
+ <text x="285" y="282" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#614d3d">多模型 Council 反复会审</text>
+ <text x="285" y="320" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#614d3d">人手动拆分模块、盯每一步</text>
+ <text x="285" y="374" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#8d6a54">吞吐量被上下文切换和调度拖住</text>
+ <rect x="595" y="180" width="410" height="245" rx="26" fill="#eaf3ff" stroke="#8db8f0" stroke-width="3"/>
+ <text x="800" y="235" text-anchor="middle" font-family="sans-serif" font-size="30" font-weight="700" fill="#2864d7">过渡：约 100 个 Worker</text>
+ <text x="800" y="282" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#38537b">几个常驻 Bot 负责分诊和规则</text>
+ <text x="800" y="320" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#38537b">每个 PR 进入独立 Worktree</text>
+ <text x="800" y="374" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#5d7090">人看标准和异常，Worker 执行</text>
+ <rect x="1110" y="180" width="410" height="245" rx="26" fill="#eef9f3" stroke="#7bc69d" stroke-width="3"/>
+ <text x="1315" y="235" text-anchor="middle" font-family="sans-serif" font-size="30" font-weight="700" fill="#2d8b60">成熟后：再放大规模</text>
+ <text x="1315" y="282" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#456c5a">Bot 复用业务记忆和工程纪律</text>
+ <text x="1315" y="320" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#456c5a">Review、发布和回滚有固定路径</text>
+ <text x="1315" y="374" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#5e7d70">规模增长建立在中层可复制之后</text>
+</g>
+<g stroke="#6f87ad" stroke-width="5" marker-end="url(#arrow)"><line x1="500" y1="302" x2="585" y2="302"/><line x1="1015" y1="302" x2="1100" y2="302"/></g>
+<text x="800" y="470" text-anchor="middle" font-family="sans-serif" font-size="25" font-weight="700" fill="#b75b26">人的工作从逐个盯执行，转向定目标、审标准、处理异常</text>
+<g filter="url(#shadow)">
+ <rect x="80" y="535" width="250" height="190" rx="24" fill="#f5efff" stroke="#b997e5" stroke-width="3"/>
+ <text x="205" y="590" text-anchor="middle" font-family="sans-serif" font-size="28" font-weight="700" fill="#7043a8">输入层</text>
+ <text x="205" y="634" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#634a7c">GitHub · Slack · X</text>
+ <text x="205" y="670" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#634a7c">Linear · Discord · 浏览器</text>
+ <text x="205" y="706" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#846c9e">统一收集反馈和任务</text>
+ <rect x="385" y="535" width="250" height="190" rx="24" fill="#eaf3ff" stroke="#8db8f0" stroke-width="3"/>
+ <text x="510" y="590" text-anchor="middle" font-family="sans-serif" font-size="28" font-weight="700" fill="#2864d7">Bot 中层</text>
+ <text x="510" y="634" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#38537b">CoS · Eng · Triage</text>
+ <text x="510" y="670" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#38537b">Release Manager</text>
+ <text x="510" y="706" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#5d7090">分诊、派发、升级</text>
+ <rect x="690" y="535" width="250" height="190" rx="24" fill="#eef9f3" stroke="#7bc69d" stroke-width="3"/>
+ <text x="815" y="590" text-anchor="middle" font-family="sans-serif" font-size="28" font-weight="700" fill="#2d8b60">Worker 层</text>
+ <text x="815" y="634" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#456c5a">实现 · 测试 · 浏览器</text>
+ <text x="815" y="670" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#456c5a">独立 Worktree</text>
+ <text x="815" y="706" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#5e7d70">产出 diff、测试、报告</text>
+ <rect x="995" y="535" width="250" height="190" rx="24" fill="#fff8e7" stroke="#efc365" stroke-width="3"/>
+ <text x="1120" y="590" text-anchor="middle" font-family="sans-serif" font-size="28" font-weight="700" fill="#ae7612">Review 层</text>
+ <text x="1120" y="634" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#6b582d">交叉审查 · HTML 原型</text>
+ <text x="1120" y="670" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#6b582d">2–4 轮止损</text>
+ <text x="1120" y="706" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#8b7643">人批准或退回</text>
+ <rect x="1300" y="535" width="220" height="190" rx="24" fill="#f0f3f8" stroke="#aebbd0" stroke-width="3"/>
+ <text x="1410" y="590" text-anchor="middle" font-family="sans-serif" font-size="28" font-weight="700" fill="#435878">回流层</text>
+ <text x="1410" y="634" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#536985">记忆 · Skill · SOP</text>
+ <text x="1410" y="670" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#536985">规则和案例复用</text>
+ <text x="1410" y="706" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#62728b">下一轮更稳</text>
+</g>
+<g stroke="#6f87ad" stroke-width="4" marker-end="url(#arrow)"><line x1="330" y1="630" x2="375" y2="630"/><line x1="635" y1="630" x2="680" y2="630"/><line x1="940" y1="630" x2="985" y2="630"/><line x1="1245" y1="630" x2="1290" y2="630"/></g>
+<text x="800" y="805" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#66758e">来源说明：结构依据公开 X 帖子与用户提供 PDF 的转述整理，数字和收益叙述需回到原始访谈核验</text>
+<text x="800" y="850" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="600" fill="#b75b26">可迁移的核心：先训练中层 Bot，再扩大 Worker 数量</text>
+</svg>

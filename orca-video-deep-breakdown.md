@@ -541,7 +541,25 @@ Orca 负责把多个 Agent、项目和任务编排起来。Ego Lite 负责进入
 
 ---
 
-## 16. 最后做一次知识验收
+## 16. 研究增补：从 Session-based 到 Bot-based
+
+这份增补来自用户提供的 PDF 摘要和 CopperForgeAI 的公开 X 帖子。它补充了一个产品层视角。Orca 被材料定义为 ADE，也就是管理人与 Agent 协作的环境层。Harness 负责模型循环、工具调用和执行，Orca 负责跨 Harness、跨 Worktree 的状态、反馈、Review 与自动化编排。
+
+### 可迁移的运营模型
+
+- 输入层收集 GitHub、Slack、X、Linear、Discord 和浏览器中的反馈
+- Bot 中层负责 CoS、Eng、Triage 和 Release Manager 等分诊、派发、升级角色
+- Worker 在独立 Worktree 中实现、测试并留下 diff、日志和报告
+- Review 层负责交叉审查、HTML 原型对比和 2–4 轮止损
+- 回流层把稳定规则写回记忆、Skill 和 SOP
+
+材料中的并发量、营收和收益数字属于作者转述，页面保留为待核验线索，不当作 Orca 官方承诺。
+
+来源：[CopperForgeAI X 原帖](https://x.com/CopperForgeAI/status/2134582177832825327) · [用户提供的 PDF](assets/sources/orca-ceo-ai-operators.pdf) · [Orca 官方仓库](https://github.com/stablyai/orca)
+
+---
+
+## 17. 最后做一次知识验收
 
 如果你真的理解了这场直播，应该能回答下面十个问题。
 
@@ -560,7 +578,7 @@ Orca 负责把多个 Agent、项目和任务编排起来。Ego Lite 负责进入
 
 ---
 
-## 17. 一句话复盘
+## 18. 一句话复盘
 
 这条视频最值得带走的思想是，把 AI 当作一组会成长的岗位来管理。每个岗位有自己的目标、记忆、项目和权限，主管岗位负责任务路由，Worktree 负责隔离，审查面板负责把复杂结果压缩成人可以快速判断的界面，最后把经验回流到岗位记忆中。
 
