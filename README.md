@@ -9,7 +9,10 @@
 
 仓库文件
 
-- `index.html` 在线阅读首页，含目录、高清截图集和点击放大
+- `index.html` 专家版在线阅读首页，含目录、高清截图集和点击放大
+- `beginner.html` 面向零基础读者的小白版深度拆解
+- `study-board.html` 章节直达、七天打卡和知识验收训练场
+- `beginner-deep-breakdown.pdf` 小白版可打印 PDF
 - `orca-video-deep-breakdown.pdf` 可打印 PDF
 - `orca-video-deep-breakdown.md` Markdown 源稿
 - `assets/` 1920×1080 高清截图与机制图原文件
