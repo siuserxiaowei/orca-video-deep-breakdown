@@ -1,0 +1,19 @@
+# Orca 视频深度拆解学习稿
+
+在线阅读地址
+
+- GitHub Pages 即将发布到 `https://siuserxiaowei.github.io/orca-video-deep-breakdown/`
+- [B 站原视频](https://www.bilibili.com/video/BV1oPUHzfEhH/)
+
+这是一份基于视频画面、音频转写和时间码整理的中文学习稿，包含产品心智模型、Worktree 隔离、Bot 编排、质量审查、内容工厂、浏览器协作、安全建议、七天学习路线和三个可复制的 Bot 模板。
+
+仓库文件
+
+- `index.html` 在线阅读首页，单文件自包含，不依赖外部图片
+- `orca-video-deep-breakdown.pdf` 可打印 PDF
+- `orca-video-deep-breakdown.md` Markdown 源稿
+- `assets/` 视频截图与机制图原文件
+
+说明
+
+B 站页面没有官方字幕，学习稿使用本地语音转写并结合画面校对。少量专有名词可能存在识别误差。视频中的产品规划和商业化内容属于录制时的嘉宾分享，具体状态请以官方渠道为准。
