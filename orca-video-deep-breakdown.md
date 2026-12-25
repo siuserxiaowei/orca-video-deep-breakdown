@@ -10,7 +10,7 @@
 
 视频原长约 2 小时，以下内容根据视频画面、音频转写和时间码重新组织。截图来自视频画面，仅用于学习分析。
 
-视频来源：[B 站原视频《4人团队怎么管上千个 bot？Orca 创始人梁津晶直播回放》](https://www.bilibili.com/video/BV1oPUHzfEhH/) · 整理拆解：siuser小伟（[X @xiaoweiAgents](https://x.com/xiaoweiAgents)）
+视频来源：[B 站原视频《4人团队怎么管上千个 bot？Orca 创始人梁津晶直播回放》](https://www.bilibili.com/video/BV1oPUHzfEhH/) · 主讲：Orca 创始人梁津晶（[X @JinjingLiang](https://x.com/JinjingLiang)） · 整理拆解：siuser小伟（[X @xiaoweiAgents](https://x.com/xiaoweiAgents)）
 
 ---
 
@@ -555,7 +555,7 @@ Orca 负责把多个 Agent、项目和任务编排起来。Ego Lite 负责进入
 
 材料中的并发量、营收和收益数字属于作者转述，页面保留为待核验线索，不当作 Orca 官方承诺。
 
-来源：[CopperForgeAI X 原帖](https://x.com/CopperForgeAI/status/2134582177832825327) · [用户提供的 PDF](assets/sources/orca-ceo-ai-operators.pdf) · [Orca 官方仓库](https://github.com/stablyai/orca)
+来源：[CopperForgeAI X 原帖](https://x.com/CopperForgeAI/status/2134582177832825327) · [用户提供的 PDF](assets/sources/orca-ceo-ai-operators.pdf) · [Orca 官方仓库](https://github.com/stablyai/orca) · [梁津晶 @JinjingLiang](https://x.com/JinjingLiang)
 
 ---
 
@@ -582,4 +582,4 @@ Orca 负责把多个 Agent、项目和任务编排起来。Ego Lite 负责进入
 
 这条视频最值得带走的思想是，把 AI 当作一组会成长的岗位来管理。每个岗位有自己的目标、记忆、项目和权限，主管岗位负责任务路由，Worktree 负责隔离，审查面板负责把复杂结果压缩成人可以快速判断的界面，最后把经验回流到岗位记忆中。
 
-视频来源：[B 站原视频](https://www.bilibili.com/video/BV1oPUHzfEhH/) · 产品资料：[stablyai/orca 官方仓库](https://github.com/stablyai/orca) · 整理拆解：siuser小伟（[X @xiaoweiAgents](https://x.com/xiaoweiAgents)）
+视频来源：[B 站原视频](https://www.bilibili.com/video/BV1oPUHzfEhH/) · 主讲：Orca 创始人梁津晶（[X @JinjingLiang](https://x.com/JinjingLiang)） · 产品资料：[stablyai/orca 官方仓库](https://github.com/stablyai/orca) · 整理拆解：siuser小伟（[X @xiaoweiAgents](https://x.com/xiaoweiAgents)）

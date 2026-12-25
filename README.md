@@ -4,6 +4,7 @@
 
 - GitHub Pages 已发布到 `https://siuserxiaowei.github.io/orca-video-deep-breakdown/`
 - [B 站原视频](https://www.bilibili.com/video/BV1oPUHzfEhH/)
+- 主讲：Orca 创始人梁津晶 · [X @JinjingLiang](https://x.com/JinjingLiang)
 - 整理拆解：siuser小伟 · [X @xiaoweiAgents](https://x.com/xiaoweiAgents)
 
 这是一份基于视频画面、音频转写和时间码整理的中文学习稿，包含产品心智模型、Worktree 隔离、Bot 编排、质量审查、内容工厂、浏览器协作、安全建议、七天学习路线和三个可复制的 Bot 模板。
